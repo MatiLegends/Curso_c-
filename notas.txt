@@ -1,0 +1,38 @@
+los namesspace sirve para ahorrarnos escribir todo un el nombre de una funcion ejem para mostrar solo con cout
+y no poniendo std::cout
+
+los tipedef sirve para asignarle un alias a una funcion
+using se usa mas que los typedef
+
+getline(cin>>ws,nombre);
+de esta manera podemos aceptar cadenas con espacio por ejemplo matias ezequiel
+pero mejor usar getline(cin,nombre);
+
+las funciones sobrecargadas sirven para que una funcion pueda hacer multiples cosas pero con distintos parametros y asi ahorrar memoria
+
+cout<<sizeof(califications)/sizeof(char)<<" bytes"<<endl; sirve para saber el tamaño de un array
+
+srand(time(NULL));// para inicializar la funcion de numeros aleatorios
+
+variable 1 = toupper(variable2) //nos sirve para pasar letras a mayusculas
+
+sudo apt update
+sudo apt install build-essential qt6-base-dev qt6-declarative-dev cmake qtcreator
+
+para poder instalar todas las dependencias para trabajar con QT y C++
+
+string *Pname = &name; //esto es un puntero lo que hace es almacenar la direccion de memoria de otra variable
+
+start_game = tolower(start_game); //para pasar strings a minusculas
+
+
+template < typename T ,typename U> //template asi puede tomar cualquier tipo de dato ya sea int,double,string etc
+auto max(T x,U y); //la letra puede ser cualquiera ya se T,S,A
+
+template < typename T ,typename U> //se debe declarar de nuevo arriba de la funcion 
+auto max(T x,U y){
+    return (x > y) ? x : y;
+}
+
+//de esta manera retornamos de manera automatica sin especificar que debe devolver la funcion
+
